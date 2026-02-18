@@ -254,11 +254,13 @@ class QuickBufferArea:
         # add area fields
         pr = out.dataProvider()
         pr.addAttributes([
+            QgsField("dist_buf", QVariant.Double),
             QgsField("area_m2", QVariant.Double),
             QgsField("area_ha", QVariant.Double),
         ])
         out.updateFields()
 
+        idx_dist = out.fields().indexFromName("dist_buf")
         idx_m2 = out.fields().indexFromName("area_m2")
         idx_ha = out.fields().indexFromName("area_ha")
 
@@ -266,6 +268,7 @@ class QuickBufferArea:
             with edit(out):
                 for f in out.getFeatures():
                     a = f.geometry().area()
+                    f[idx_dist] = float(dist_m)
                     f[idx_m2] = float(a)
                     f[idx_ha] = float(a) / 10000.0
                     out.updateFeature(f)

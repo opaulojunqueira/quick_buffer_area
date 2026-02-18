@@ -12,8 +12,8 @@ email=contato@paulojunqueira.com
 
 about=Buffer Rápido + Área automatiza a criação de buffers (em metros) para camadas vetoriais e calcula automaticamente a área resultante em m² e hectares (ha). Ideal para análises rápidas em rotinas agroambientais, como zonas de proteção, áreas de influência e delimitações de entorno.
 
-tracker=http://bugs
-repository=http://repo
+tracker=https://github.com/opaulojunqueira/quick_buffer_area/issues
+repository=https://github.com/opaulojunqueira/quick_buffer_area
 # End of mandatory metadata
 
 # Recommended items:
@@ -25,7 +25,7 @@ hasProcessingProvider=no
 # Tags are comma separated with spaces allowed
 tags=qgis, buffer, area, agro, gis, processing, plugin
 
-homepage=http://homepage
+homepage=https://paulojunqueira.com
 category=Plugins
 icon=icon.png
 # experimental flag
